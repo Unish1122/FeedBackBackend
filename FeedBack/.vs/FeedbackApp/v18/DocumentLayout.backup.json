@@ -1,34 +1,86 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\UNISH.B\\Downloads\\FeedBackApp-Backend\\output\\",
+  "WorkspaceRootPath": "C:\\Users\\UNISH.B\\Downloads\\FeedBackApp-Backend\\FeedBack\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{4C3FB9AA-5E24-4AA7-A78C-E258EFD0AA72}|FeedBackApp\\FeedBackApp.csproj|c:\\users\\unish.b\\downloads\\feedbackapp-backend\\output\\feedbackapp\\models\\surveyversion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4C3FB9AA-5E24-4AA7-A78C-E258EFD0AA72}|FeedBackApp\\FeedBackApp.csproj|solutionrelative:feedbackapp\\models\\surveyversion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{4C3FB9AA-5E24-4AA7-A78C-E258EFD0AA72}|FeedBackApp\\FeedBackApp.csproj|c:\\users\\unish.b\\downloads\\feedbackapp-backend\\feedback\\feedbackapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C3FB9AA-5E24-4AA7-A78C-E258EFD0AA72}|FeedBackApp\\FeedBackApp.csproj|solutionrelative:feedbackapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4C3FB9AA-5E24-4AA7-A78C-E258EFD0AA72}|FeedBackApp\\FeedBackApp.csproj|c:\\users\\unish.b\\downloads\\feedbackapp-backend\\output\\feedbackapp\\services\\surveyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{4C3FB9AA-5E24-4AA7-A78C-E258EFD0AA72}|FeedBackApp\\FeedBackApp.csproj|c:\\users\\unish.b\\downloads\\feedbackapp-backend\\feedback\\feedbackapp\\controllers\\auditcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C3FB9AA-5E24-4AA7-A78C-E258EFD0AA72}|FeedBackApp\\FeedBackApp.csproj|solutionrelative:feedbackapp\\controllers\\auditcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C3FB9AA-5E24-4AA7-A78C-E258EFD0AA72}|FeedBackApp\\FeedBackApp.csproj|c:\\users\\unish.b\\downloads\\feedbackapp-backend\\feedback\\feedbackapp\\models\\dtos\\auditlogdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C3FB9AA-5E24-4AA7-A78C-E258EFD0AA72}|FeedBackApp\\FeedBackApp.csproj|solutionrelative:feedbackapp\\models\\dtos\\auditlogdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C3FB9AA-5E24-4AA7-A78C-E258EFD0AA72}|FeedBackApp\\FeedBackApp.csproj|c:\\users\\unish.b\\downloads\\feedbackapp-backend\\feedback\\feedbackapp\\services\\surveyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4C3FB9AA-5E24-4AA7-A78C-E258EFD0AA72}|FeedBackApp\\FeedBackApp.csproj|solutionrelative:feedbackapp\\services\\surveyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4C3FB9AA-5E24-4AA7-A78C-E258EFD0AA72}|FeedBackApp\\FeedBackApp.csproj|c:\\users\\unish.b\\downloads\\feedbackapp-backend\\output\\feedbackapp\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{4C3FB9AA-5E24-4AA7-A78C-E258EFD0AA72}|FeedBackApp\\FeedBackApp.csproj|c:\\users\\unish.b\\downloads\\feedbackapp-backend\\feedback\\feedbackapp\\models\\survey.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C3FB9AA-5E24-4AA7-A78C-E258EFD0AA72}|FeedBackApp\\FeedBackApp.csproj|solutionrelative:feedbackapp\\models\\survey.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C3FB9AA-5E24-4AA7-A78C-E258EFD0AA72}|FeedBackApp\\FeedBackApp.csproj|c:\\users\\unish.b\\downloads\\feedbackapp-backend\\feedback\\feedbackapp\\controllers\\surveycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C3FB9AA-5E24-4AA7-A78C-E258EFD0AA72}|FeedBackApp\\FeedBackApp.csproj|solutionrelative:feedbackapp\\controllers\\surveycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C3FB9AA-5E24-4AA7-A78C-E258EFD0AA72}|FeedBackApp\\FeedBackApp.csproj|c:\\users\\unish.b\\downloads\\feedbackapp-backend\\feedback\\feedbackapp\\services\\auditservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C3FB9AA-5E24-4AA7-A78C-E258EFD0AA72}|FeedBackApp\\FeedBackApp.csproj|solutionrelative:feedbackapp\\services\\auditservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C3FB9AA-5E24-4AA7-A78C-E258EFD0AA72}|FeedBackApp\\FeedBackApp.csproj|c:\\users\\unish.b\\downloads\\feedbackapp-backend\\feedback\\feedbackapp\\models\\dtos\\surveydtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C3FB9AA-5E24-4AA7-A78C-E258EFD0AA72}|FeedBackApp\\FeedBackApp.csproj|solutionrelative:feedbackapp\\models\\dtos\\surveydtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C3FB9AA-5E24-4AA7-A78C-E258EFD0AA72}|FeedBackApp\\FeedBackApp.csproj|c:\\users\\unish.b\\downloads\\feedbackapp-backend\\feedback\\feedbackapp\\controllers\\responsecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C3FB9AA-5E24-4AA7-A78C-E258EFD0AA72}|FeedBackApp\\FeedBackApp.csproj|solutionrelative:feedbackapp\\controllers\\responsecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C3FB9AA-5E24-4AA7-A78C-E258EFD0AA72}|FeedBackApp\\FeedBackApp.csproj|c:\\users\\unish.b\\downloads\\feedbackapp-backend\\feedback\\feedbackapp\\repository\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C3FB9AA-5E24-4AA7-A78C-E258EFD0AA72}|FeedBackApp\\FeedBackApp.csproj|solutionrelative:feedbackapp\\repository\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C3FB9AA-5E24-4AA7-A78C-E258EFD0AA72}|FeedBackApp\\FeedBackApp.csproj|c:\\users\\unish.b\\downloads\\feedbackapp-backend\\feedback\\feedbackapp\\interfaces\\iauditdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C3FB9AA-5E24-4AA7-A78C-E258EFD0AA72}|FeedBackApp\\FeedBackApp.csproj|solutionrelative:feedbackapp\\interfaces\\iauditdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C3FB9AA-5E24-4AA7-A78C-E258EFD0AA72}|FeedBackApp\\FeedBackApp.csproj|c:\\users\\unish.b\\downloads\\feedbackapp-backend\\feedback\\feedbackapp\\models\\dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C3FB9AA-5E24-4AA7-A78C-E258EFD0AA72}|FeedBackApp\\FeedBackApp.csproj|solutionrelative:feedbackapp\\models\\dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C3FB9AA-5E24-4AA7-A78C-E258EFD0AA72}|FeedBackApp\\FeedBackApp.csproj|c:\\users\\unish.b\\downloads\\feedbackapp-backend\\feedback\\feedbackapp\\context\\feedbackdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C3FB9AA-5E24-4AA7-A78C-E258EFD0AA72}|FeedBackApp\\FeedBackApp.csproj|solutionrelative:feedbackapp\\context\\feedbackdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C3FB9AA-5E24-4AA7-A78C-E258EFD0AA72}|FeedBackApp\\FeedBackApp.csproj|c:\\users\\unish.b\\downloads\\feedbackapp-backend\\feedback\\feedbackapp\\context\\auditdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C3FB9AA-5E24-4AA7-A78C-E258EFD0AA72}|FeedBackApp\\FeedBackApp.csproj|solutionrelative:feedbackapp\\context\\auditdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C3FB9AA-5E24-4AA7-A78C-E258EFD0AA72}|FeedBackApp\\FeedBackApp.csproj|c:\\users\\unish.b\\downloads\\feedbackapp-backend\\feedback\\feedbackapp\\models\\question.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C3FB9AA-5E24-4AA7-A78C-E258EFD0AA72}|FeedBackApp\\FeedBackApp.csproj|solutionrelative:feedbackapp\\models\\question.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C3FB9AA-5E24-4AA7-A78C-E258EFD0AA72}|FeedBackApp\\FeedBackApp.csproj|c:\\users\\unish.b\\downloads\\feedbackapp-backend\\feedback\\feedbackapp\\models\\surveyversion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C3FB9AA-5E24-4AA7-A78C-E258EFD0AA72}|FeedBackApp\\FeedBackApp.csproj|solutionrelative:feedbackapp\\models\\surveyversion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C3FB9AA-5E24-4AA7-A78C-E258EFD0AA72}|FeedBackApp\\FeedBackApp.csproj|c:\\users\\unish.b\\downloads\\feedbackapp-backend\\feedback\\feedbackapp\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4C3FB9AA-5E24-4AA7-A78C-E258EFD0AA72}|FeedBackApp\\FeedBackApp.csproj|solutionrelative:feedbackapp\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4C3FB9AA-5E24-4AA7-A78C-E258EFD0AA72}|FeedBackApp\\FeedBackApp.csproj|c:\\users\\unish.b\\downloads\\feedbackapp-backend\\output\\feedbackapp\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{4C3FB9AA-5E24-4AA7-A78C-E258EFD0AA72}|FeedBackApp\\FeedBackApp.csproj|c:\\users\\unish.b\\downloads\\feedbackapp-backend\\feedback\\feedbackapp\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4C3FB9AA-5E24-4AA7-A78C-E258EFD0AA72}|FeedBackApp\\FeedBackApp.csproj|solutionrelative:feedbackapp\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4C3FB9AA-5E24-4AA7-A78C-E258EFD0AA72}|FeedBackApp\\FeedBackApp.csproj|c:\\users\\unish.b\\downloads\\feedbackapp-backend\\output\\feedbackapp\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "AbsoluteMoniker": "D:0:0:{4C3FB9AA-5E24-4AA7-A78C-E258EFD0AA72}|FeedBackApp\\FeedBackApp.csproj|c:\\users\\unish.b\\downloads\\feedbackapp-backend\\feedback\\feedbackapp\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{4C3FB9AA-5E24-4AA7-A78C-E258EFD0AA72}|FeedBackApp\\FeedBackApp.csproj|solutionrelative:feedbackapp\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BE773221-C0A6-4327-A70E-3D488E147CBA}|FeedBackApp.Tests\\FeedBackApp.Tests.csproj|c:\\users\\unish.b\\downloads\\feedbackapp-backend\\output\\feedbackapp.tests\\authservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{BE773221-C0A6-4327-A70E-3D488E147CBA}|FeedBackApp.Tests\\FeedBackApp.Tests.csproj|c:\\users\\unish.b\\downloads\\feedbackapp-backend\\feedback\\feedbackapp.tests\\authservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{BE773221-C0A6-4327-A70E-3D488E147CBA}|FeedBackApp.Tests\\FeedBackApp.Tests.csproj|solutionrelative:feedbackapp.tests\\authservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4C3FB9AA-5E24-4AA7-A78C-E258EFD0AA72}|FeedBackApp\\FeedBackApp.csproj|c:\\users\\unish.b\\downloads\\feedbackapp-backend\\output\\feedbackapp\\models\\dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4C3FB9AA-5E24-4AA7-A78C-E258EFD0AA72}|FeedBackApp\\FeedBackApp.csproj|solutionrelative:feedbackapp\\models\\dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -42,37 +94,193 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
+              "Title": "AuditLogDto.cs",
+              "DocumentMoniker": "C:\\Users\\UNISH.B\\Downloads\\FeedBackApp-Backend\\FeedBack\\FeedBackApp\\Models\\DTOs\\AuditLogDto.cs",
+              "RelativeDocumentMoniker": "FeedBackApp\\Models\\DTOs\\AuditLogDto.cs",
+              "ToolTip": "C:\\Users\\UNISH.B\\Downloads\\FeedBackApp-Backend\\FeedBack\\FeedBackApp\\Models\\DTOs\\AuditLogDto.cs",
+              "RelativeToolTip": "FeedBackApp\\Models\\DTOs\\AuditLogDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T17:40:34.259Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\UNISH.B\\Downloads\\FeedBackApp-Backend\\FeedBack\\FeedBackApp\\Program.cs",
+              "RelativeDocumentMoniker": "FeedBackApp\\Program.cs",
+              "ToolTip": "C:\\Users\\UNISH.B\\Downloads\\FeedBackApp-Backend\\FeedBack\\FeedBackApp\\Program.cs",
+              "RelativeToolTip": "FeedBackApp\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABAAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T17:29:22.304Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AuditDbContextFactory.cs",
+              "DocumentMoniker": "C:\\Users\\UNISH.B\\Downloads\\FeedBackApp-Backend\\FeedBack\\FeedBackApp\\Context\\AuditDbContextFactory.cs",
+              "RelativeDocumentMoniker": "FeedBackApp\\Context\\AuditDbContextFactory.cs",
+              "ToolTip": "C:\\Users\\UNISH.B\\Downloads\\FeedBackApp-Backend\\FeedBack\\FeedBackApp\\Context\\AuditDbContextFactory.cs",
+              "RelativeToolTip": "FeedBackApp\\Context\\AuditDbContextFactory.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAwBUAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T13:49:24.498Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FeedBackDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\UNISH.B\\Downloads\\FeedBackApp-Backend\\FeedBack\\FeedBackApp\\Context\\FeedBackDbContext.cs",
+              "RelativeDocumentMoniker": "FeedBackApp\\Context\\FeedBackDbContext.cs",
+              "ToolTip": "C:\\Users\\UNISH.B\\Downloads\\FeedBackApp-Backend\\FeedBack\\FeedBackApp\\Context\\FeedBackDbContext.cs",
+              "RelativeToolTip": "FeedBackApp\\Context\\FeedBackDbContext.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA+wH4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T13:49:14.428Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Survey.cs",
+              "DocumentMoniker": "C:\\Users\\UNISH.B\\Downloads\\FeedBackApp-Backend\\FeedBack\\FeedBackApp\\Models\\Survey.cs",
+              "RelativeDocumentMoniker": "FeedBackApp\\Models\\Survey.cs",
+              "ToolTip": "C:\\Users\\UNISH.B\\Downloads\\FeedBackApp-Backend\\FeedBack\\FeedBackApp\\Models\\Survey.cs",
+              "RelativeToolTip": "FeedBackApp\\Models\\Survey.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAwwCMAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T12:34:42.975Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "SurveyService.cs",
-              "DocumentMoniker": "C:\\Users\\UNISH.B\\Downloads\\FeedBackApp-Backend\\output\\FeedBackApp\\Services\\SurveyService.cs",
+              "DocumentMoniker": "C:\\Users\\UNISH.B\\Downloads\\FeedBackApp-Backend\\FeedBack\\FeedBackApp\\Services\\SurveyService.cs",
               "RelativeDocumentMoniker": "FeedBackApp\\Services\\SurveyService.cs",
-              "ToolTip": "C:\\Users\\UNISH.B\\Downloads\\FeedBackApp-Backend\\output\\FeedBackApp\\Services\\SurveyService.cs",
+              "ToolTip": "C:\\Users\\UNISH.B\\Downloads\\FeedBackApp-Backend\\FeedBack\\FeedBackApp\\Services\\SurveyService.cs",
               "RelativeToolTip": "FeedBackApp\\Services\\SurveyService.cs",
-              "ViewState": "AgIAAFQAAAAAAAAAAAAWwA0AAAAlAAAAAAAAAA==",
+              "ViewState": "AgIAAGkBAAAAAAAAAAAqwAoAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-22T10:38:47.936Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
+              "Title": "AuditController.cs",
+              "DocumentMoniker": "C:\\Users\\UNISH.B\\Downloads\\FeedBackApp-Backend\\FeedBack\\FeedBackApp\\Controllers\\AuditController.cs",
+              "RelativeDocumentMoniker": "FeedBackApp\\Controllers\\AuditController.cs",
+              "ToolTip": "C:\\Users\\UNISH.B\\Downloads\\FeedBackApp-Backend\\FeedBack\\FeedBackApp\\Controllers\\AuditController.cs",
+              "RelativeToolTip": "FeedBackApp\\Controllers\\AuditController.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAYwEQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T13:49:32.311Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuditService.cs",
+              "DocumentMoniker": "C:\\Users\\UNISH.B\\Downloads\\FeedBackApp-Backend\\FeedBack\\FeedBackApp\\Services\\AuditService.cs",
+              "RelativeDocumentMoniker": "FeedBackApp\\Services\\AuditService.cs",
+              "ToolTip": "C:\\Users\\UNISH.B\\Downloads\\FeedBackApp-Backend\\FeedBack\\FeedBackApp\\Services\\AuditService.cs",
+              "RelativeToolTip": "FeedBackApp\\Services\\AuditService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T13:50:51.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SurveyController.cs",
+              "DocumentMoniker": "C:\\Users\\UNISH.B\\Downloads\\FeedBackApp-Backend\\FeedBack\\FeedBackApp\\Controllers\\SurveyController.cs",
+              "RelativeDocumentMoniker": "FeedBackApp\\Controllers\\SurveyController.cs",
+              "ToolTip": "C:\\Users\\UNISH.B\\Downloads\\FeedBackApp-Backend\\FeedBack\\FeedBackApp\\Controllers\\SurveyController.cs",
+              "RelativeToolTip": "FeedBackApp\\Controllers\\SurveyController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA8AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T14:36:57.007Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IAuditDbContextFactory.cs",
+              "DocumentMoniker": "C:\\Users\\UNISH.B\\Downloads\\FeedBackApp-Backend\\FeedBack\\FeedBackApp\\Interfaces\\IAuditDbContextFactory.cs",
+              "RelativeDocumentMoniker": "FeedBackApp\\Interfaces\\IAuditDbContextFactory.cs",
+              "ToolTip": "C:\\Users\\UNISH.B\\Downloads\\FeedBackApp-Backend\\FeedBack\\FeedBackApp\\Interfaces\\IAuditDbContextFactory.cs",
+              "RelativeToolTip": "FeedBackApp\\Interfaces\\IAuditDbContextFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T18:31:55.873Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ResponseController.cs",
+              "DocumentMoniker": "C:\\Users\\UNISH.B\\Downloads\\FeedBackApp-Backend\\FeedBack\\FeedBackApp\\Controllers\\ResponseController.cs",
+              "RelativeDocumentMoniker": "FeedBackApp\\Controllers\\ResponseController.cs",
+              "ToolTip": "C:\\Users\\UNISH.B\\Downloads\\FeedBackApp-Backend\\FeedBack\\FeedBackApp\\Controllers\\ResponseController.cs",
+              "RelativeToolTip": "FeedBackApp\\Controllers\\ResponseController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T18:34:01.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SurveyDtos.cs",
+              "DocumentMoniker": "C:\\Users\\UNISH.B\\Downloads\\FeedBackApp-Backend\\FeedBack\\FeedBackApp\\Models\\DTOs\\SurveyDtos.cs",
+              "RelativeDocumentMoniker": "FeedBackApp\\Models\\DTOs\\SurveyDtos.cs",
+              "ToolTip": "C:\\Users\\UNISH.B\\Downloads\\FeedBackApp-Backend\\FeedBack\\FeedBackApp\\Models\\DTOs\\SurveyDtos.cs",
+              "RelativeToolTip": "FeedBackApp\\Models\\DTOs\\SurveyDtos.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAUwD0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T16:29:26.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "C:\\Users\\UNISH.B\\Downloads\\FeedBackApp-Backend\\FeedBack\\FeedBackApp\\Repository\\Repository.cs",
+              "RelativeDocumentMoniker": "FeedBackApp\\Repository\\Repository.cs",
+              "ToolTip": "C:\\Users\\UNISH.B\\Downloads\\FeedBackApp-Backend\\FeedBack\\FeedBackApp\\Repository\\Repository.cs",
+              "RelativeToolTip": "FeedBackApp\\Repository\\Repository.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwCAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T18:37:09.387Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
               "Title": "SurveyVersion.cs",
-              "DocumentMoniker": "C:\\Users\\UNISH.B\\Downloads\\FeedBackApp-Backend\\output\\FeedBackApp\\Models\\SurveyVersion.cs",
+              "DocumentMoniker": "C:\\Users\\UNISH.B\\Downloads\\FeedBackApp-Backend\\FeedBack\\FeedBackApp\\Models\\SurveyVersion.cs",
               "RelativeDocumentMoniker": "FeedBackApp\\Models\\SurveyVersion.cs",
-              "ToolTip": "C:\\Users\\UNISH.B\\Downloads\\FeedBackApp-Backend\\output\\FeedBackApp\\Models\\SurveyVersion.cs",
+              "ToolTip": "C:\\Users\\UNISH.B\\Downloads\\FeedBackApp-Backend\\FeedBack\\FeedBackApp\\Models\\SurveyVersion.cs",
               "RelativeToolTip": "FeedBackApp\\Models\\SurveyVersion.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAVAAAAAAAAAA==",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwA0AAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-22T09:51:22.849Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 16,
               "Title": "User.cs",
-              "DocumentMoniker": "C:\\Users\\UNISH.B\\Downloads\\FeedBackApp-Backend\\output\\FeedBackApp\\Models\\User.cs",
+              "DocumentMoniker": "C:\\Users\\UNISH.B\\Downloads\\FeedBackApp-Backend\\FeedBack\\FeedBackApp\\Models\\User.cs",
               "RelativeDocumentMoniker": "FeedBackApp\\Models\\User.cs",
-              "ToolTip": "C:\\Users\\UNISH.B\\Downloads\\FeedBackApp-Backend\\output\\FeedBackApp\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\UNISH.B\\Downloads\\FeedBackApp-Backend\\FeedBack\\FeedBackApp\\Models\\User.cs",
               "RelativeToolTip": "FeedBackApp\\Models\\User.cs",
               "ViewState": "AgIAABAAAAAAAAAAAAAwwBsAAABCAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -81,11 +289,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 19,
               "Title": "AuthServiceTests.cs",
-              "DocumentMoniker": "C:\\Users\\UNISH.B\\Downloads\\FeedBackApp-Backend\\output\\FeedBackApp.Tests\\AuthServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\UNISH.B\\Downloads\\FeedBackApp-Backend\\FeedBack\\FeedBackApp.Tests\\AuthServiceTests.cs",
               "RelativeDocumentMoniker": "FeedBackApp.Tests\\AuthServiceTests.cs",
-              "ToolTip": "C:\\Users\\UNISH.B\\Downloads\\FeedBackApp-Backend\\output\\FeedBackApp.Tests\\AuthServiceTests.cs",
+              "ToolTip": "C:\\Users\\UNISH.B\\Downloads\\FeedBackApp-Backend\\FeedBack\\FeedBackApp.Tests\\AuthServiceTests.cs",
               "RelativeToolTip": "FeedBackApp.Tests\\AuthServiceTests.cs",
               "ViewState": "AgIAAIAAAAAAAAAAAAAwwJcAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -94,11 +302,37 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 11,
+              "Title": "AuthDtos.cs",
+              "DocumentMoniker": "C:\\Users\\UNISH.B\\Downloads\\FeedBackApp-Backend\\FeedBack\\FeedBackApp\\Models\\DTOs\\AuthDtos.cs",
+              "RelativeDocumentMoniker": "FeedBackApp\\Models\\DTOs\\AuthDtos.cs",
+              "ToolTip": "C:\\Users\\UNISH.B\\Downloads\\FeedBackApp-Backend\\FeedBack\\FeedBackApp\\Models\\DTOs\\AuthDtos.cs",
+              "RelativeToolTip": "FeedBackApp\\Models\\DTOs\\AuthDtos.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwCIAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T11:26:17.498Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Question.cs",
+              "DocumentMoniker": "C:\\Users\\UNISH.B\\Downloads\\FeedBackApp-Backend\\FeedBack\\FeedBackApp\\Models\\Question.cs",
+              "RelativeDocumentMoniker": "FeedBackApp\\Models\\Question.cs",
+              "ToolTip": "C:\\Users\\UNISH.B\\Downloads\\FeedBackApp-Backend\\FeedBack\\FeedBackApp\\Models\\Question.cs",
+              "RelativeToolTip": "FeedBackApp\\Models\\Question.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T12:36:52.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
               "Title": "AuthService.cs",
-              "DocumentMoniker": "C:\\Users\\UNISH.B\\Downloads\\FeedBackApp-Backend\\output\\FeedBackApp\\Services\\AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\UNISH.B\\Downloads\\FeedBackApp-Backend\\FeedBack\\FeedBackApp\\Services\\AuthService.cs",
               "RelativeDocumentMoniker": "FeedBackApp\\Services\\AuthService.cs",
-              "ToolTip": "C:\\Users\\UNISH.B\\Downloads\\FeedBackApp-Backend\\output\\FeedBackApp\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\UNISH.B\\Downloads\\FeedBackApp-Backend\\FeedBack\\FeedBackApp\\Services\\AuthService.cs",
               "RelativeToolTip": "FeedBackApp\\Services\\AuthService.cs",
               "ViewState": "AgIAAEMAAAAAAAAAAAAawEkAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -107,24 +341,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "AuthDtos.cs",
-              "DocumentMoniker": "C:\\Users\\UNISH.B\\Downloads\\FeedBackApp-Backend\\output\\FeedBackApp\\Models\\DTOs\\AuthDtos.cs",
-              "RelativeDocumentMoniker": "FeedBackApp\\Models\\DTOs\\AuthDtos.cs",
-              "ToolTip": "C:\\Users\\UNISH.B\\Downloads\\FeedBackApp-Backend\\output\\FeedBackApp\\Models\\DTOs\\AuthDtos.cs",
-              "RelativeToolTip": "FeedBackApp\\Models\\DTOs\\AuthDtos.cs",
-              "ViewState": "AgIAABgAAAAAAAAAAAAYwCoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-21T11:26:17.498Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 18,
               "Title": "launchSettings.json",
-              "DocumentMoniker": "C:\\Users\\UNISH.B\\Downloads\\FeedBackApp-Backend\\output\\FeedBackApp\\Properties\\launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\UNISH.B\\Downloads\\FeedBackApp-Backend\\FeedBack\\FeedBackApp\\Properties\\launchSettings.json",
               "RelativeDocumentMoniker": "FeedBackApp\\Properties\\launchSettings.json",
-              "ToolTip": "C:\\Users\\UNISH.B\\Downloads\\FeedBackApp-Backend\\output\\FeedBackApp\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\UNISH.B\\Downloads\\FeedBackApp-Backend\\FeedBack\\FeedBackApp\\Properties\\launchSettings.json",
               "RelativeToolTip": "FeedBackApp\\Properties\\launchSettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",

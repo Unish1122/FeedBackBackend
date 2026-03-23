@@ -1,5 +1,51 @@
 [
   {
+    "ContainingType": "FeedBackApp.Controllers.AuditController",
+    "Method": "GetLogs",
+    "RelativePath": "api/Audit",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "page",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "pageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "search",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "action",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "entity",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FeedBackApp.Controllers.AuditController",
+    "Method": "GetMeta",
+    "RelativePath": "api/Audit/meta",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "FeedBackApp.Controllers.AuthController",
     "Method": "Login",
     "RelativePath": "api/auth/login",
@@ -33,22 +79,6 @@
   },
   {
     "ContainingType": "FeedBackApp.Controllers.SurveyController",
-    "Method": "Create",
-    "RelativePath": "api/Survey",
-    "HttpMethod": "POST",
-    "IsController": true,
-    "Order": 0,
-    "Parameters": [
-      {
-        "Name": "dto",
-        "Type": "FeedBackApp.Models.DTOs.CreateSurveyDto",
-        "IsRequired": true
-      }
-    ],
-    "ReturnTypes": []
-  },
-  {
-    "ContainingType": "FeedBackApp.Controllers.SurveyController",
     "Method": "GetAll",
     "RelativePath": "api/Survey",
     "HttpMethod": "GET",
@@ -64,6 +94,22 @@
         "Name": "PageSize",
         "Type": "System.Int32",
         "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FeedBackApp.Controllers.SurveyController",
+    "Method": "Create",
+    "RelativePath": "api/Survey",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "FeedBackApp.Models.DTOs.CreateSurveyDto",
+        "IsRequired": true
       }
     ],
     "ReturnTypes": []

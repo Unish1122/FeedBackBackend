@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FeedBackApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0e1daa1d21925d6298e26f4d86106100df9515c4")]
 [assembly: System.Reflection.AssemblyProductAttribute("FeedBackApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FeedBackApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

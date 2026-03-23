@@ -13,22 +13,22 @@ namespace FeedBackApp.Services
     public class AuditService : IAuditService
     {
         private readonly IAuditDbContextFactory _dbFactory;
-        private readonly ILogger<AuditService>  _logger;
+        private readonly ILogger<AuditService> _logger;
 
         public AuditService(IAuditDbContextFactory dbFactory, ILogger<AuditService> logger)
         {
             _dbFactory = dbFactory;
-            _logger    = logger;
+            _logger = logger;
         }
 
         public async Task LogAsync(
-            string  action,
-            string  entityName,
+            string action,
+            string entityName,
             string? entityId,
-            int?    userId        = null,
-            string? oldValues     = null,
-            string? newValues     = null,
-            string? ipAddress     = null,
+            int? userId = null,
+            string? oldValues = null,
+            string? newValues = null,
+            string? ipAddress = null,
             string? correlationId = null)
         {
             try
@@ -45,14 +45,14 @@ namespace FeedBackApp.Services
 
                 var log = new AuditLog
                 {
-                    Action        = action,
-                    EntityName    = entityName,
-                    EntityId      = entityId,
-                    UserId        = userId,
-                    Changes       = changes,
-                    IPAddress     = ipAddress,
+                    Action = action,
+                    EntityName = entityName,
+                    EntityId = entityId,
+                    UserId = userId,
+                    Changes = changes,
+                    IPAddress = ipAddress,
                     CorrelationId = correlationId,
-                    Timestamp     = DateTime.UtcNow
+                    Timestamp = DateTime.UtcNow
                 };
 
                 // Independent context — never shares a UoW with the caller
@@ -76,8 +76,10 @@ namespace FeedBackApp.Services
 
         private static object TryParseJson(string json)
         {
-            try   { return JsonSerializer.Deserialize<JsonElement>(json); }
+            try { return JsonSerializer.Deserialize<JsonElement>(json); }
             catch { return json; }
         }
     }
 }
+
+

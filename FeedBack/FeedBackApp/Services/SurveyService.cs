@@ -89,42 +89,51 @@ namespace FeedBackApp.Services
 
         public async Task<PaginatedResult<SurveyListDto>> GetAllAsync(PaginationParams pagination, int userId, string role)
         {
-            IQueryable<Survey> query = _surveyRepo.GetQueryable()
-                .Include(s => s.Versions);
+            var pageNumber = pagination.PageNumber <= 0 ? 1 : pagination.PageNumber;
+            var pageSize = pagination.PageSize <= 0 ? 20 : Math.Min(pagination.PageSize, 50);
+
+            var query = _surveyRepo.GetQueryable()
+                .Include(s => s.Versions)
+                .Join(_userRepo.GetQueryable(),
+                    s => s.CreatedBy,
+                    u => u.Id,
+                    (s, u) => new { Survey = s, CreatorName = u.Username })
+                .Where(x => !x.Survey.IsDeleted)
+                .AsQueryable();
 
             if (role != UserRole.Admin.ToString())
             {
-                query = query.Where(s => s.CreatedBy == userId);
+                query = query.Where(x => x.Survey.CreatedBy == userId);
             }
 
             var totalCount = await query.CountAsync();
 
             var surveys = await query
-                .OrderByDescending(s => s.CreatedAt)
-                .Skip((pagination.PageNumber - 1) * pagination.PageSize)
-                .Take(pagination.PageSize)
-                .Select(s => new SurveyListDto
+                .OrderByDescending(x => x.Survey.CreatedAt)
+                .Skip((pageNumber - 1) * pageSize)
+                .Take(pageSize)
+                .Select(x => new SurveyListDto
                 {
-                    Id = s.Id,
-                    Title = s.Title,
-                    Status = s.Status.ToString(),
-                    PublicToken = s.PublicToken.ToString(),
-                    ResponseCount = s.Versions
-                        .SelectMany(v => v.Responses)
-                        .Count(),
-                    CurrentVersion = s.Versions
+                    Id = x.Survey.Id,
+                    Title = x.Survey.Title,
+                    Status = x.Survey.Status.ToString(),
+                    PublicToken = x.Survey.PublicToken.ToString(),
+                    ResponseCount = x.Survey.Versions.SelectMany(v => v.Responses).Count(),
+                    CurrentVersion = x.Survey.Versions
                         .OrderByDescending(v => v.VersionNumber)
                         .Select(v => v.VersionNumber)
                         .FirstOrDefault(),
-                    CreatedAt = s.CreatedAt
+                    CreatedAt = x.Survey.CreatedAt,
+                    CreatedBy = x.Survey.CreatedBy,
+                    CreatorName = x.CreatorName
                 })
                 .ToListAsync();
 
             return new PaginatedResult<SurveyListDto>
             {
                 Items = surveys,
-                PageNumber = pagination.PageNumber,
-                PageSize = pagination.PageSize,
+                PageNumber = pageNumber,
+                PageSize = pageSize,
                 TotalCount = totalCount
             };
         }

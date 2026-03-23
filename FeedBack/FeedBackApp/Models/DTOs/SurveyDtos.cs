@@ -57,6 +57,8 @@ namespace FeedBackApp.Models.DTOs
         public int ResponseCount { get; set; }
         public int CurrentVersion { get; set; }
         public DateTime CreatedAt { get; set; }
+        public int CreatedBy { get; set; }
+        public string CreatorName { get; set; } = string.Empty;
     }
 
     public class PublicSurveyDto

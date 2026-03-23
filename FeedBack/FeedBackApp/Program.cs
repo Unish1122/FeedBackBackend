@@ -1,7 +1,7 @@
 using FeedBackApp.Context;
 using FeedBackApp.Exceptions.Middleware;
-using FeedBackApp.Interfaces.RepositoryInterface;
 using FeedBackApp.Interfaces;
+using FeedBackApp.Interfaces.RepositoryInterface;
 using FeedBackApp.Repository;
 using FeedBackApp.Services;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
@@ -10,11 +10,14 @@ using Microsoft.IdentityModel.Tokens;
 using Microsoft.OpenApi.Models;
 using System.Security.Cryptography;
 using System.Text;
+using System.Text.Json;
 
 var builder = WebApplication.CreateBuilder(args);
 
 // ── CONTROLLERS ───────────────────────────────────────────────────────────────
-builder.Services.AddControllers();
+builder.Services.AddControllers()
+    .AddJsonOptions(opts =>
+        opts.JsonSerializerOptions.PropertyNamingPolicy = JsonNamingPolicy.CamelCase);
 builder.Services.AddEndpointsApiExplorer();
 
 // ── SWAGGER + JWT ──────────────────────────────────────────────────────────────

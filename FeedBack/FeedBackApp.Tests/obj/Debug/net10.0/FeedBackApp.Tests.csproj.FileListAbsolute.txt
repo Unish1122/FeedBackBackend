@@ -339,3 +339,14 @@ C:\Users\UNISH.B\Downloads\FeedBackApp-Backend\output\FeedBackApp.Tests\obj\Debu
 C:\Users\UNISH.B\Downloads\FeedBackApp-Backend\output\FeedBackApp.Tests\obj\Debug\net10.0\FeedBackApp.Tests.pdb
 C:\Users\UNISH.B\Downloads\FeedBackApp-Backend\output\FeedBackApp.Tests\obj\Debug\net10.0\FeedBackApp.Tests.genruntimeconfig.cache
 C:\Users\UNISH.B\Downloads\FeedBackApp-Backend\output\FeedBackApp.Tests\obj\Debug\net10.0\ref\FeedBackApp.Tests.dll
+C:\Users\UNISH.B\Downloads\FeedBackApp-Backend\FeedBack\FeedBackApp.Tests\bin\Debug\net10.0\.msCoverageSourceRootsMapping_FeedBackApp.Tests
+C:\Users\UNISH.B\Downloads\FeedBackApp-Backend\FeedBack\FeedBackApp.Tests\bin\Debug\net10.0\CoverletSourceRootsMapping_FeedBackApp.Tests
+C:\Users\UNISH.B\Downloads\FeedBackApp-Backend\FeedBack\FeedBackApp.Tests\obj\Debug\net10.0\FeedBackApp.Tests.csproj.AssemblyReference.cache
+C:\Users\UNISH.B\Downloads\FeedBackApp-Backend\FeedBack\FeedBackApp.Tests\obj\Debug\net10.0\FeedBackApp.Tests.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\UNISH.B\Downloads\FeedBackApp-Backend\FeedBack\FeedBackApp.Tests\obj\Debug\net10.0\FeedBackApp.Tests.AssemblyInfoInputs.cache
+C:\Users\UNISH.B\Downloads\FeedBackApp-Backend\FeedBack\FeedBackApp.Tests\obj\Debug\net10.0\FeedBackApp.Tests.AssemblyInfo.cs
+C:\Users\UNISH.B\Downloads\FeedBackApp-Backend\FeedBack\FeedBackApp.Tests\obj\Debug\net10.0\FeedBackApp.Tests.csproj.CoreCompileInputs.cache
+C:\Users\UNISH.B\Downloads\FeedBackApp-Backend\FeedBack\FeedBackApp.Tests\obj\Debug\net10.0\FeedBackApp.Tests.sourcelink.json
+C:\Users\UNISH.B\Downloads\FeedBackApp-Backend\FeedBack\FeedBackApp.Tests\obj\Debug\net10.0\FeedBackApp.Tests.dll
+C:\Users\UNISH.B\Downloads\FeedBackApp-Backend\FeedBack\FeedBackApp.Tests\obj\Debug\net10.0\refint\FeedBackApp.Tests.dll
+C:\Users\UNISH.B\Downloads\FeedBackApp-Backend\FeedBack\FeedBackApp.Tests\obj\Debug\net10.0\FeedBackApp.Tests.pdb

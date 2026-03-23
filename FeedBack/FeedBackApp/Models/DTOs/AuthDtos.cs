@@ -18,8 +18,6 @@ namespace FeedBackApp.Models.DTOs
         [MaxLength(100)]
         public string Password { get; set; } = string.Empty;
 
-        // Role field removed — all public registrations create Creator accounts.
-        // Admin accounts are seeded directly in the database.
     }
 
     public class LoginDto

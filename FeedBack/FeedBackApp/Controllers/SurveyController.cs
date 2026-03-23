@@ -15,15 +15,14 @@ namespace FeedBackApp.Controllers
 
         public SurveyController(ISurveyService surveyService) => _surveyService = surveyService;
 
-        private int    GetUserId()   => int.Parse(User.FindFirstValue(ClaimTypes.NameIdentifier)!);
+        private int GetUserId() => int.Parse(User.FindFirstValue(ClaimTypes.NameIdentifier)!);
         private string GetUserRole() => User.FindFirstValue(ClaimTypes.Role) ?? string.Empty;
 
-        [HttpPost]
-        public async Task<IActionResult> Create([FromBody] CreateSurveyDto dto)
+        [HttpGet]
+        public async Task<IActionResult> GetAll([FromQuery] PaginationParams pagination)
         {
-            var result = await _surveyService.CreateAsync(dto, GetUserId());
-            return CreatedAtAction(nameof(GetById), new { id = result.Id },
-                new { success = true, data = result });
+            var result = await _surveyService.GetAllAsync(pagination, GetUserId(), GetUserRole());
+            return Ok(new { success = true, data = result });
         }
 
         [HttpGet("{id}")]
@@ -33,11 +32,12 @@ namespace FeedBackApp.Controllers
             return Ok(new { success = true, data = result });
         }
 
-        [HttpGet]
-        public async Task<IActionResult> GetAll([FromQuery] PaginationParams pagination)
+        [HttpPost]
+        public async Task<IActionResult> Create([FromBody] CreateSurveyDto dto)
         {
-            var result = await _surveyService.GetAllAsync(pagination, GetUserId(), GetUserRole());
-            return Ok(new { success = true, data = result });
+            var result = await _surveyService.CreateAsync(dto, GetUserId());
+            return CreatedAtAction(nameof(GetById), new { id = result.Id },
+                new { success = true, data = result });
         }
 
         [HttpPut("{id}")]
@@ -67,7 +67,6 @@ namespace FeedBackApp.Controllers
             var result = await _surveyService.CloseAsync(id, GetUserId(), GetUserRole());
             return Ok(new { success = true, data = result });
         }
-
         [HttpDelete("{id}")]
         public async Task<IActionResult> Delete(int id)
         {
@@ -83,3 +82,4 @@ namespace FeedBackApp.Controllers
         }
     }
 }
+    
